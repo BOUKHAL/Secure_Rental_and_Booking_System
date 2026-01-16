@@ -1,0 +1,10 @@
+# Ignorer tous les markdown
+*.md
+*.json
+# Dossiers inutiles Java
+/target/
+/.idea/
+/.vscode/
+
+# Logs
+*.log
